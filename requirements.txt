@@ -1,0 +1,11 @@
+tqdm
+pandas
+py2neo
+langchain==0.3.9
+langchainhub
+langchain_openai
+gradio==4.44.1
+faiss-cpu
+python-dotenv
+chromadb
+bs4
